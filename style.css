@@ -1,0 +1,146 @@
+/* ===================================
+   RentEase Style
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    background:#5b5c5d;
+}
+
+/* Sidebar */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:250px;
+    height:100vh;
+    background:#212529;
+    overflow-y:auto;
+}
+
+.sidebar .logo{
+    color:#da9e9e;
+    font-size:24px;
+    font-weight:bold;
+    text-align:center;
+    padding:20px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.sidebar a{
+    display:block;
+    color:#eadddd;
+    text-decoration:none;
+    padding:15px 20px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#b6c0cf;
+    color:#fff;
+}
+
+.sidebar a.active{
+    background:#0d6efd;
+    color:#fff;
+}
+
+/* Content */
+
+.content{
+    margin-left:250px;
+    padding:25px;
+}
+
+/* Card */
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.dashboard-card{
+    border-radius:15px;
+}
+
+.dashboard-card h6{
+    font-size:16px;
+    margin-bottom:10px;
+}
+
+.dashboard-card h2{
+    font-weight:bold;
+}
+
+/* Table */
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead th{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.table tbody td{
+    vertical-align:middle;
+}
+
+/* Button */
+
+.btn{
+    border-radius:8px;
+}
+
+/* Modal */
+
+.modal-content{
+    border-radius:15px;
+}
+
+/* Form */
+
+.form-control,
+.form-select{
+    border-radius:8px;
+}
+
+/* Badge */
+
+.badge{
+    padding:7px 10px;
+    font-size:13px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:40px;
+    color:#464444;
+    font-size:14px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.sidebar{
+    width:100%;
+    height:auto;
+    position:relative;
+}
+
+.content{
+    margin-left:0;
+}
+
+}
